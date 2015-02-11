@@ -20,7 +20,7 @@ When the pull request is submitted, people should go over the request, discuss a
 
 Pull requests should never be merged if the code does not work. The one rule is that the master branch should always run.
 
-B. Adding Stuff to utils
+B. Adding Stuff to `utils`
 
 Chances are we will end up developing little snippets of code that can go into utils such as little functions that turn out to have many use cases (maybe many people develop them, or there are recurring patterns in our code).
 
