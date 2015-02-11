@@ -22,6 +22,6 @@ Pull requests should never be merged if the code does not work. The one rule is 
 
 B. Adding Stuff to `utils`
 
-Chances are we will end up developing little snippets of code that can go into utils such as little functions that turn out to have many use cases (maybe many people develop them, or there are recurring patterns in our code).
+Chances are, we will end up developing code that can go into `utils`. For example, functions that turn out to have many use cases. (It may be that many people develop the same function, or there are recurring patterns in our code.) The general procedure is that you should write whatever code you need to complete your task. Then, we can come back and consider adding things to `utils` based on what people develop.
 
 Please create issues to encapsulate these things and put them in good places in utils. You may also anticipate them if you like.
