@@ -8,7 +8,7 @@ A. General Comments
 
 1. Pick your task from the issues list or, if you have reason to, create a new issue describing your task. Your task should be something rather specific that can be incrementally added to the Nimage repo (like implementing some particular model, or tweaking something). You should associate your task with a corresponding milestone so people can tell what general topic area you are working in.
 2. Assign yourself to said issue.
-3. Create a branch with a title that clearly associates said branch with said issue (I like to use 'Addresses-Issue-<issue-num>').
+3. Create a branch with a title that clearly associates said branch with said issue (I like to use 'Addresses-Issue-*issue-num*').
 4. Develop stuff!
 5. When you are done, create a pull request. Be sure to close the issue with the pull request (https://help.github.com/articles/closing-issues-via-commit-messages/). (Note that pull requests will actually automatically inherit your commit titles, so if your last commit is something like 'closes #26', then the pull request will automatically close #26).
 
