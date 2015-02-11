@@ -16,11 +16,11 @@ More than one person can work on the same issue, though conflicts are annoying t
 - announce or discuss design choices
 - share information
 
-When the pull request is submitted, people should go over the request, discuss and make sure everything is fine. Then the branch will be merged to master. Ta-dah! Seamless! Pull requests should never be merged if the code does not work.
+When the pull request is submitted, people should go over the request, discuss and make sure everything is fine. Then the branch will be merged to master. Ta-dah! Seamless! 
 
-The one rule is that the master branch should always run.
+Pull requests should never be merged if the code does not work. The one rule is that the master branch should always run.
 
-B. Adding Stuff to Utils
+B. Adding Stuff to utils
 
 Chances are we will end up developing little snippets of code that can go into utils such as little functions that turn out to have many use cases (maybe many people develop them, or there are recurring patterns in our code).
 
