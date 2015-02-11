@@ -12,8 +12,8 @@ A. General Comments
 4. Develop stuff!
 5. When you are done, create a pull request. Be sure to close the issue with the pull request (https://help.github.com/articles/closing-issues-via-commit-messages/). (Note that pull requests will actually automatically inherit your commit titles, so if your last commit is something like 'closes #26', then the pull request will automatically close #26).
 
-More than one person can work on the same issue, though conflicts are annoying to resolve. However you should
-- use the issue as a forum to announce or discuss design choices
+More than one person can work on the same issue, though conflicts are annoying to resolve. However you should use the issue as a forum to 
+-announce or discuss design choices
 - share information
 
 When the pull request is submitted, people should go over the request, discuss and make sure everything is fine. Then the branch will be merged to master. Ta-dah! Seamless! Pull requests should never be merged if the code does not work.
