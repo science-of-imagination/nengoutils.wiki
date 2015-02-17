@@ -4,4 +4,4 @@ Remember to branch from master if you are working on a new issue. You may branch
 
 Number 2:
 
-Pull requests should not be merged unless it is validated by someone who is was not working on the branch associated with the request. One person validating should be considered enough for the sake of making things easy.
+A pull request should not be merged unless it is validated by someone who was not working on the branch associated with it. One person's validation should be considered enough for the sake of making things easy.
