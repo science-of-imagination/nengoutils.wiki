@@ -1,0 +1,1 @@
+Data in for individual files should be stored separately. Model parameters should be easily accessible (in a seprate params.data file from the model output, output.data, params and outputs should be associated somehow.). 
